@@ -16,8 +16,3 @@ pip install -r requirements.txt
 ## How to run
 Open notebook/project.ipynb in Google Colab (badge below) and run all cells.
 
-## Results
-Summary of metrics + link to results/evaluation.csv and figures.
-
-## Report
-See presentation.pdf
